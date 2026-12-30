@@ -1,0 +1,11 @@
+{
+  "client_id": "https://heyeric5624-oss.github.io/mcp-meta/client-metadata.json",
+  "client_name": "TikTok Ops Local MCP Bridge",
+  "redirect_uris": [
+    "http://localhost:19099/oauth/callback",
+    "http://127.0.0.1:19099/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
